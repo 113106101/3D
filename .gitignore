@@ -12,3 +12,4 @@ VR2025專題/
 *.mp4
 .DS_Store
 ._.DS_Store
+*firebase-adminsdk*.json
