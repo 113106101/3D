@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "scan_time": "2025-08-09 13:42:58.600",
+  "sacrum_class_raw": "supine",
+  "posture_position": "supine",
+  "sacrum_protection": "neutral",
+  "sacrum_confidence": 0.91,
+  "heel_class": "heel_correct",
+  "heel_confidence": 0.88,
+  "analysis_elapsed_seconds": 7.9,
+  "camera_serial": "SIM123456",
+  "camera_name": "SimulatedCam",
+  "created_at": "2025-08-09T14:49:19.870Z"
+}

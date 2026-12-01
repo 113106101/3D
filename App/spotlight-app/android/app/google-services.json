@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889882822412",
+    "project_id": "spotlightapp-535aa",
+    "storage_bucket": "spotlightapp-535aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889882822412:android:08f2faaef68ffa2555ab29",
+        "android_client_info": {
+          "package_name": "com.anonymous.spotlightapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzejMeLxq2zVe-RlfbAHF1ix3g-957U4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

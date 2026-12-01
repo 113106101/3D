@@ -1,0 +1,29 @@
+services:
+  backend:
+    build:
+      context: ./backend       # <-- context points to backend folder
+      dockerfile: Dockerfile   # optional if named Dockerfile
+    
+    ports:
+      - "5000:5000"      # change port accordingly
+    environment:
+      DB_HOST: 203.64.84.39
+      DB_USER: root
+      DB_PASSWORD: H701_UniversityDatabase
+      DB_NAME: test
+    depends_on:
+      - mysql
+
+  mysql:
+    image: mysql:8.0
+    environment:
+      TZ: Asia/Taipei
+      MYSQL_ROOT_PASSWORD: H701_UniversityDatabase
+      MYSQL_DATABASE: test   # example DB name
+    ports:
+      - "33067:33067"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:

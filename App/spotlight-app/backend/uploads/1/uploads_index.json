@@ -1,0 +1,17 @@
+{
+  "event_id": 1,
+  "files": {
+    "rgb_raw": [
+      "rgb_masked_raw.jpg"
+    ],
+    "rgb_annotated": [
+      "rgb_masked_annotated.jpg"
+    ],
+    "sacrum_depth": [
+      "sacrum_depth_proc.png"
+    ],
+    "heel_depth": [
+      "heel_depth_proc.png"
+    ]
+  }
+}

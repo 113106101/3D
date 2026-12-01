@@ -1,0 +1,14 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+.expo/
+android/.gradle/
+android/app/build/
+android/build/
+PressureUlcerPositioningSystem/images/
+VR2025專題/
+*.apk
+*.mp4
+.DS_Store
+._.DS_Store

@@ -1,0 +1,11 @@
+{
+  "timestamp_iso": "2025-12-12T14:43:22+08:00",
+  "sacrum_class": "right_sacrum_correct",
+  "sacrum_side": "right",
+  "sacrum_protection": "correct",
+  "sacrum_confidence": 1.0,
+  "heel_class": "heel_correct",
+  "heel_confidence": 1.0,
+  "camera_serial": "336522303906",
+  "camera_name": "Intel RealSense D455F"
+}
